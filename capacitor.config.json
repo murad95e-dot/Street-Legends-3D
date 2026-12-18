@@ -1,0 +1,7 @@
+{
+  "appId": "az.streetlegends.game",
+  "appName": "Street Legends",
+  "webDir": "www",
+  "server": {"androidScheme": "https"},
+  "ios": {"contentInset": "always"}
+}

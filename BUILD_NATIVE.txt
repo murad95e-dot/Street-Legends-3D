@@ -1,0 +1,12 @@
+APK / IPA hazırlamaq üçün (Capacitor) - ixtiyari
+
+Lazım olanlar: Node.js, Android üçün Android Studio, iOS üçün Mac + Xcode (App Store üçün Apple Developer hesabı).
+
+1) Bu "native" qovluğunda "www" adlı qovluq yarat və üst qovluqdakı index.html, style.css, manifest.webmanifest, sw.js və icons qovluğunu ora kopyala.
+2) npm install
+3) npx cap add android      (iOS üçün: npx cap add ios)
+4) npx cap sync
+5) npx cap open android     (iOS üçün: npx cap open ios)
+6) Android Studio-da Build > Build APK, Xcode-da isə Product > Archive.
+
+Qeyd: Three.js və maşın modelləri internetdən yüklənir. Tam oflayn tətbiq üçün Three.js və .glb fayllarını www qovluğuna yükləyib index.html-də yolları dəyişmək lazımdır.
